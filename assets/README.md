@@ -76,9 +76,10 @@ No other colours, anywhere.
 | `ultra` | `#12078F` | The only full band besides ink; ink colour on paper |
 | `muted` | `#A39D96` | Secondary text, on ink and panel only |
 
-Translucent rules: `rgb(163 157 150 / 30%)` on ink, `rgb(238 234 228 / 28%)`
-on ultra, `rgb(12 11 11 / 22%)` on paper. Secondary text on paper is
-`rgb(12 11 11 / 62%)`.
+Translucent rules are named per ground: `--rule-on-ink` (`rgb(163 157 150 / 30%)`),
+`--rule-on-ultra` (`rgb(238 234 228 / 28%)`), `--rule-on-paper` (`rgb(12 11 11 / 22%)`), plus
+`--rule-envelope` (`rgb(12 11 11 / 62%)`) for the envelope outline. Secondary text on paper is
+the solid `--muted-light` `#5B5650`; a tint is never text.
 
 Contrast (WCAG 2.1, computed from the hex values):
 
@@ -94,7 +95,7 @@ Contrast (WCAG 2.1, computed from the hex values):
 | pale / ultra | 8.46 | Text on ultra | Pass |
 | ink / off | 16.40 | Text on paper, selected picker row | Pass |
 | ultra / off | 12.06 | Mark glyphs, labels on paper | Pass |
-| ink 62% / off | 5.23 | Secondary text on paper | Pass |
+| muted-light / off | 6.06 | Secondary text on paper | Pass |
 | pale 45% / panel | 3.10 | Dialog outline (non-text) | Pass (≥ 3) |
 | ink / ultra | 1.36 | — | Never used |
 | pale / off | 1.43 | — | Never used |

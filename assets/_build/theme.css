@@ -18,7 +18,7 @@
   --pale: #c5c2eb;
   --ultra: #12078f;
   --muted: #a39d96;
-  --ink62: rgb(12 11 11 / 62%);
+  --muted-light: #5b5650;
 
   --display: "Unbounded", sans-serif;
   --body: "Schibsted Grotesk", sans-serif;
@@ -33,6 +33,7 @@
   --rule-on-ink: rgb(163 157 150 / 30%);
   --rule-on-ultra: rgb(238 234 228 / 28%);
   --rule-on-paper: rgb(12 11 11 / 22%);
+  --rule-envelope: rgb(12 11 11 / 62%);
 
   --rule: var(--rule-on-ink);
   --punch: var(--ink);
@@ -43,7 +44,7 @@
   --ground: var(--off);
   --text: var(--ink);
   --voice: var(--ultra);
-  --quiet: var(--ink62);
+  --quiet: var(--muted-light);
   --rule: var(--rule-on-paper);
   --punch: var(--off);
   --logo: url(../brand/logo-light.svg);
@@ -232,7 +233,7 @@ body {
   bottom: 0;
 }
 .env .mic {
-  color: var(--ink62);
+  color: var(--muted-light);
 }
 .env__from {
   position: absolute;
