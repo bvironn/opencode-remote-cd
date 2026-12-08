@@ -1,0 +1,3 @@
+site/** linguist-documentation
+assets/** linguist-documentation
+assets/_build/gifenc.esm.js linguist-vendored
