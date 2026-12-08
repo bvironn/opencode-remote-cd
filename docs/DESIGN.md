@@ -67,8 +67,10 @@ Six colours, no others anywhere.
 | ultra | `#12078F` | the only full band besides ink; ink colour on paper |
 | muted | `#A39D96` | secondary text, on ink and panel only |
 
-Translucent rules: `rgb(163 157 150 / 30%)` on ink, `rgb(238 234 228 / 28%)` on
-ultra, `rgb(12 11 11 / 22%)` on paper.
+Translucent rules are named per ground: `--rule-on-ink` is `rgb(163 157 150 / 30%)` on
+ink, `--rule-on-ultra` is `rgb(238 234 228 / 28%)` on ultra, `--rule-on-paper` is
+`rgb(12 11 11 / 22%)` on paper. Each ground points `--rule` at its own token, so a rule
+never borrows another ground's tint.
 
 ### Contrast (WCAG 2.1, computed)
 

@@ -28,7 +28,13 @@
   --text: var(--off);
   --voice: var(--pale);
   --quiet: var(--muted);
-  --rule: rgb(163 157 150 / 30%);
+
+  /* hairline rules, named per ground; each ground points --rule at one */
+  --rule-on-ink: rgb(163 157 150 / 30%);
+  --rule-on-ultra: rgb(238 234 228 / 28%);
+  --rule-on-paper: rgb(12 11 11 / 22%);
+
+  --rule: var(--rule-on-ink);
   --punch: var(--ink);
   --logo: url(../brand/logo-dark.svg);
 }
@@ -38,7 +44,7 @@
   --text: var(--ink);
   --voice: var(--ultra);
   --quiet: var(--ink62);
-  --rule: rgb(12 11 11 / 22%);
+  --rule: var(--rule-on-paper);
   --punch: var(--off);
   --logo: url(../brand/logo-light.svg);
 }
@@ -290,7 +296,7 @@ body {
   right: 22px;
   bottom: 24px;
   padding-top: 7px;
-  border-top: 1px solid rgb(12 11 11 / 22%);
+  border-top: 1px solid var(--rule-on-paper);
   font-size: 13px;
   line-height: 1.2;
 }

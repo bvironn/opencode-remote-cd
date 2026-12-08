@@ -46,9 +46,9 @@
   --ultra: #12078f;
   --muted: #a39d96;
 
-  --rule-ink: rgb(163 157 150 / 30%);
-  --rule-ultra: rgb(238 234 228 / 28%);
-  --rule-paper: rgb(12 11 11 / 22%);
+  --rule-on-ink: rgb(163 157 150 / 30%);
+  --rule-on-ultra: rgb(238 234 228 / 28%);
+  --rule-on-paper: rgb(12 11 11 / 22%);
 
   --display: "Unbounded", system-ui, sans-serif;
   --body: "Schibsted Grotesk", system-ui, sans-serif;
@@ -152,14 +152,14 @@ code, pre, kbd, samp {
   --fg: var(--off);
   --fg2: var(--muted);
   --acc: var(--pale);
-  --rule: var(--rule-ink);
+  --rule: var(--rule-on-ink);
   --punch: var(--ink);
   --focus: var(--off);
   --code-bg: var(--panel);
   --s-bg: var(--off);
   --s-fg: var(--ink);
   --s-acc: var(--ultra);
-  --s-rule: var(--rule-paper);
+  --s-rule: var(--rule-on-paper);
   --s-focus: var(--ink);
 }
 
@@ -169,14 +169,14 @@ code, pre, kbd, samp {
   --fg: var(--off);
   --fg2: var(--pale);
   --acc: var(--pale);
-  --rule: var(--rule-ultra);
+  --rule: var(--rule-on-ultra);
   --punch: var(--ultra);
   --focus: var(--off);
   --code-bg: var(--ink);
   --s-bg: var(--off);
   --s-fg: var(--ink);
   --s-acc: var(--ultra);
-  --s-rule: var(--rule-paper);
+  --s-rule: var(--rule-on-paper);
   --s-focus: var(--ink);
 }
 
@@ -539,7 +539,7 @@ code { color: var(--acc); font-weight: 600; overflow-wrap: anywhere; }
   background: var(--off);
   color: var(--ink);
   --acc: var(--ultra);
-  --rule: var(--rule-paper);
+  --rule: var(--rule-on-paper);
   --band: var(--off);
 }
 
@@ -1252,14 +1252,14 @@ code { color: var(--acc); font-weight: 600; overflow-wrap: anywhere; }
     --fg: var(--ink);
     --fg2: var(--ink);
     --acc: var(--ultra);
-    --rule: var(--rule-paper);
+    --rule: var(--rule-on-paper);
     --punch: var(--off);
     --focus: var(--ink);
     --code-bg: transparent;
     --s-bg: var(--ultra);
     --s-fg: var(--off);
     --s-acc: var(--pale);
-    --s-rule: var(--rule-ultra);
+    --s-rule: var(--rule-on-ultra);
     --s-focus: var(--off);
   }
 

@@ -68,8 +68,9 @@ Seis colores, ninguno más en ninguna parte.
 | ultra | `#12078F` | la única banda completa además de ink; color de tinta sobre papel |
 | muted | `#A39D96` | texto secundario, solo sobre ink y panel |
 
-Reglas translúcidas: `rgb(163 157 150 / 30%)` sobre ink,
-`rgb(238 234 228 / 28%)` sobre ultra, `rgb(12 11 11 / 22%)` sobre papel.
+Las reglas translúcidas tienen nombre por fondo: `--rule-on-ink` es `rgb(163 157 150 / 30%)`
+sobre ink, `--rule-on-ultra` es `rgb(238 234 228 / 28%)` sobre ultra y `--rule-on-paper` es
+`rgb(12 11 11 / 22%)` sobre papel. Cada fondo apunta `--rule` a la suya.
 
 ### Contraste (WCAG 2.1, calculado)
 
