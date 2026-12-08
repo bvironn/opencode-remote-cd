@@ -1,0 +1,27 @@
+{
+  "brand": "opencode-remote-cd",
+  "pieces": {
+    "symbol": "assets/brand/logo.svg",
+    "symbol-light": "assets/brand/logo-light.svg",
+    "symbol-dark": "assets/brand/logo-dark.svg",
+    "symbol-mono": "assets/brand/logo-mono.svg",
+    "symbol-512": [
+      "assets/brand/logo-dark-512.png",
+      "assets/brand/logo-light-512.png",
+      "assets/brand/logo-mono-512.png"
+    ],
+    "symbol-1024": [
+      "assets/brand/logo-dark-1024.png",
+      "assets/brand/logo-light-1024.png",
+      "assets/brand/logo-mono-1024.png"
+    ],
+    "favicon": "assets/brand/favicon.svg",
+    "favicon-ico": "assets/brand/favicon.ico",
+    "apple-touch": "assets/brand/apple-touch-icon.png",
+    "social": "assets/social/social-preview.png",
+    "readme-hero-light": "assets/readme/hero-light.png",
+    "readme-hero-dark": "assets/readme/hero-dark.png",
+    "kit-sheet": "docs/DESIGN.md",
+    "build": "assets/_build/build.sh"
+  }
+}
