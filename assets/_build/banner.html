@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>opencode-remote-cd npm banner</title>
+<link rel="stylesheet" href="theme.css">
+<script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'dark'</script>
+<style>
+  body { width: 1200px; height: 400px; overflow: hidden; display: grid; grid-template-rows: 14px 1fr 14px; }
+  .main { display: grid; grid-template-columns: 168px 1fr 340px; gap: 48px; align-items: center; padding: 0 64px; }
+  .logo { width: 168px; height: 168px; }
+  .name { font-size: 20px; font-weight: 600; color: var(--voice); }
+  h1 { margin-top: 10px; font-size: 46px; white-space: nowrap; }
+  .route { margin-top: 24px; display: grid; gap: 8px; font-size: 22px; font-weight: 600; line-height: 1.2; }
+  .route span { display: inline-block; width: 124px; color: var(--quiet); font: 600 13px / 1 var(--body); letter-spacing: 0.16em; text-transform: uppercase; }
+  .route .bad b { font-weight: 600; }
+  .side { display: flex; flex-direction: column; justify-content: center; gap: 22px; height: 100%; padding: 32px 0; }
+  .side p { font-size: 15px; color: var(--quiet); line-height: 1.4; }
+  .issuer { width: 220px; margin-left: auto; }
+  .issuer .mic { margin-top: 6px; }
+  .side .rule { height: 1px; background: var(--rule); }
+</style>
+<body>
+  <div class="air" data-postal="chevrons" data-arg="-5"></div>
+  <div class="main">
+    <div class="logo"></div>
+    <div>
+      <p class="name">opencode-remote-cd</p>
+      <h1 class="display">/cd without the <span class="strike">C:\</span></h1>
+      <div class="route">
+        <p class="bad"><span>Returned</span><b class="strike">C:\</b>root\projects</p>
+        <p><span>Delivered</span>/root/projects</p>
+      </div>
+    </div>
+    <div class="side">
+      <p>Community plugin. Not affiliated with or endorsed by OpenCode.</p>
+      <div class="rule"></div>
+      <div class="issuer"><div data-postal="signature"></div><p class="mic">by Bairon M.</p></div>
+    </div>
+  </div>
+  <div class="air" data-postal="chevrons" data-arg="-5"></div>
+<script type="module">
+  import { hydrate } from './postal.js';
+  hydrate();
+  window.ready = true;
+</script>
+</body>
