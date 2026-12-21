@@ -4,20 +4,22 @@
 <link rel="stylesheet" href="theme.css">
 <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'dark'</script>
 <style>
+  /* 1280x640 at 1x. Shown near 500px wide, so labels hold at 34px and body at 30px. */
   body { width: 1280px; height: 640px; overflow: hidden; display: grid; grid-template-rows: 14px 1fr 14px; }
-  .main { display: grid; grid-template-columns: 1fr 400px; gap: 64px; padding: 44px 72px 40px; }
-  .left { display: flex; flex-direction: column; }
-  .logo { width: 120px; height: 120px; }
-  h1 { margin-top: 34px; font-size: 60px; line-height: 1.04; }
-  .name { margin-top: 18px; font-size: 22px; font-weight: 600; }
-  .sub { margin-top: 4px; font-size: 19px; color: var(--quiet); }
-  .foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; padding-top: 16px; border-top: 1px solid var(--rule); }
-  .foot p { font-size: 15px; color: var(--quiet); max-width: 30ch; line-height: 1.4; }
-  .issuer { width: 200px; }
-  .issuer .mic { margin-top: 6px; }
-  .right { display: flex; flex-direction: column; gap: 14px; }
-  .label { color: var(--voice); margin-bottom: 8px; }
-  .zoom { zoom: 1.13636; }
+  .main { display: grid; grid-template-columns: minmax(0, 1fr) 352px; gap: 56px; padding: 34px 64px 34px 72px; }
+  .left { display: flex; flex-direction: column; min-width: 0; }
+  .logo { width: 104px; height: 104px; flex: none; }
+  h1 { margin-top: 22px; font-size: 62px; line-height: 1.04; letter-spacing: -0.035em; white-space: nowrap; }
+  .name { margin-top: 14px; font-size: 36px; font-weight: 600; line-height: 1.2; }
+  .sub { margin-top: 8px; font-size: 34px; line-height: 1.25; color: var(--quiet); }
+  .foot { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  .foot p { font-size: 29px; color: var(--quiet); max-width: 410px; line-height: 1.28; }
+  .issuer { width: 236px; flex: none; }
+  .issuer .mic { margin-top: 4px; font-size: 24px; letter-spacing: 0.10em; white-space: nowrap; }
+  .right { display: flex; flex-direction: column; gap: 8px; }
+  .beat { display: grid; gap: 4px; }
+  .label { font-size: 34px; line-height: 1.2; color: var(--voice); }
+  .art { display: block; width: 352px; height: 200px; image-rendering: pixelated; }
 </style>
 <body>
   <div class="air" data-postal="chevrons" data-arg="-5"></div>
@@ -33,8 +35,14 @@
       </div>
     </div>
     <div class="right">
-      <div><p class="label mic">Before — built-in /cd</p><div class="zoom" data-postal="envelope" data-arg="returned"></div></div>
-      <div><p class="label mic">After — opencode-remote-cd</p><div class="zoom" data-postal="envelope" data-arg="delivered"></div></div>
+      <div class="beat">
+        <p class="label mic">Before</p>
+        <img class="art" src="../art/letter-returned-pale.png" width="352" height="200" alt="">
+      </div>
+      <div class="beat">
+        <p class="label mic">After</p>
+        <img class="art" src="../art/letter-delivered-pale.png" width="352" height="200" alt="">
+      </div>
     </div>
   </div>
   <div class="air" data-postal="chevrons" data-arg="-5"></div>
@@ -44,3 +52,4 @@
   window.ready = true;
 </script>
 </body>
+</html>

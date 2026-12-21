@@ -139,12 +139,17 @@ The only decoration. Each element carries information or frames it.
   ink grounds, off ink for ultra, ultra ink for paper. Displayed at 480×360 CSS
   px (intrinsic / 2), `image-rendering: pixelated`, never shrunk further,
   `alt=""` and `aria-hidden="true"`. Used once per surface.
-- **Never:** rounded corners, shadows, other gradients, glass, emoji, icon
-  libraries, photos, badges for numbers that do not exist.
+- **Never in the interface:** rounded corners, shadows, other gradients, glass,
+  emoji, icon libraries, photos, badges for numbers that do not exist.
+- **Never in illustration:** flat geometric envelopes, more than one ink, or a
+  mark that pretends to be an object.
 
 ## Hero metaphor: the mis-addressed letter
 
-Two flat envelopes, postal grammar, not dithered.
+Two physical paper envelopes, rendered as a 1-bit dither in three-quarter view with light from
+the upper left. The returned letter is creased, has a folded corner and drifting fibres, and is
+cancelled with boxed marks. The delivered letter is crisp, stamped and postmarked. Micro labels
+and address captions under each envelope carry the exact paths and outcomes.
 
 | | Returned | Delivered |
 | --- | --- | --- |
@@ -213,10 +218,10 @@ and stroke `currentColor`, stroke-width 9.5, round joins).
 
 | Surface | Size | Notes |
 | --- | --- | --- |
-| README hero | 1600×880 (800 CSS px @2x), dark and light | the two envelopes |
+| README hero | 1600×880 (800 CSS px @2x) and 720×1040 narrow, dark and light | two 1-bit physical envelopes, labels and path captions |
 | Demo GIF | 960×600 | flow A of the picker; storyboard in `assets/demo/` |
 | npm banner | 1200×400 | mark, tagline, issuer slot |
-| Social preview | 1280×640 | mark, tagline, envelopes, issuer slot |
+| Social preview | 1280×640 | mark, tagline, two 1-bit envelope plates, issuer slot |
 | Site | `site/index.html` | one page, GitHub Pages from the repo root |
 
 ## References

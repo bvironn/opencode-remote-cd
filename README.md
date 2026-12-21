@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.png">
-  <img src="assets/readme/hero-dark.png" width="800" alt="Two envelopes. Before, built-in /cd: a letter addressed to C:\root\projects, with C:\ struck through, cancelled and stamped Returned to sender, Location not found: C:\root\projects. After, opencode-remote-cd: a letter addressed to /root/projects, postmarked Delivered, with the TUI footer /root/projects:main.">
+  <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/readme/hero-light.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-narrow-light.png">
+  <source media="(max-width: 1011px)" srcset="assets/readme/hero-narrow-dark.png">
+  <img src="assets/readme/hero-dark.png" width="800" alt="Two physical envelopes in 1-bit dither. Before, built-in /cd: a creased envelope addressed to C:\root\projects, with C:\ struck through, cancelled and stamped Returned. After, opencode-remote-cd: a clean envelope addressed to /root/projects, postmarked Delivered. Headline: /cd without the C:\.">
 </picture>
 
 # opencode-remote-cd

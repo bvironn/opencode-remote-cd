@@ -135,9 +135,10 @@ the author's site and the domain is never printed.
 
 | Asset | Alt text |
 | --- | --- |
-| `readme/hero-*.png` | Two envelopes. Before, built-in /cd: a letter addressed to C:\root\projects, with C:\ struck through, cancelled and stamped Returned to sender, Location not found: C:\root\projects. After, opencode-remote-cd: a letter addressed to /root/projects, postmarked Delivered, with the TUI footer /root/projects:main. |
+| `readme/hero-*.png` | Two physical envelopes in 1-bit dither. Before, built-in /cd: a creased envelope addressed to C:\root\projects, with C:\ struck through, cancelled and stamped Returned. After, opencode-remote-cd: a clean envelope addressed to /root/projects, postmarked Delivered. Headline: /cd without the C:\. |
+| `readme/hero-narrow-*.png` | Same illustration stacked for narrow screens. |
 | `demo/demo.gif` | Terminal demo: /cd opens a directory picker at /root, typing proj filters to projects/, Enter descends, typing web and Enter descends into webapp, Enter on Use this directory moves the footer to /root/projects/webapp:main. |
-| `social/social-preview.png` | opencode-remote-cd: /cd without the C:\. A letter addressed to C:\root\projects is returned to sender; the one addressed to /root/projects is delivered. |
+| `social/social-preview.png` | opencode-remote-cd: /cd without the C:\. Two physical envelopes in 1-bit dither: Before, a creased letter cancelled and returned; After, a clean letter postmarked Delivered. Signed by Bairon M. |
 | `social/npm-banner.png` | opencode-remote-cd: a perforated stamp bearing /cd, the tagline /cd without the C:\, and "by Bairon M." with a signature. |
 | `brand/logo*.svg` | opencode-remote-cd |
 | `art/sorting-rack-*.png` | Decorative: `alt=""`, `aria-hidden="true"`. (Describes, for reference: a wooden mail-sorting rack with one letter being slotted into a cubby.) |

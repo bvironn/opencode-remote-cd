@@ -9,6 +9,7 @@ trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$B" "$R" "$S" ../demo
 
 bun logo.ts "$TMP"
+bun art.ts
 
 # One browser for every static render.
 {
@@ -21,7 +22,10 @@ bun logo.ts "$TMP"
   echo "[\"$B/favicon-dark.svg\",\"$B/favicon-32.png\",32,32],"
   echo "[\"$TMP/favicon-48.svg\",\"$B/favicon-48.png\",48,48],"
   echo "[\"$TMP/apple-touch.svg\",\"$B/apple-touch-icon.png\",180,180],"
-  for t in dark light; do echo "[\"hero.html\",\"$R/hero-$t.png\",800,440,2,\"$t\"],"; done
+  for t in dark light; do
+    echo "[\"hero.html\",\"$R/hero-$t.png\",800,440,2,\"$t\"],"
+    echo "[\"hero.html\",\"$R/hero-narrow-$t.png\",360,520,2,\"$t\"],"
+  done
   echo "[\"banner.html\",\"$S/npm-banner.png\",1200,400,1,\"dark\"],"
   echo "[\"social.html\",\"$S/social-preview.png\",1280,640,1,\"dark\"]"
   echo ']'

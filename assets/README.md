@@ -35,6 +35,9 @@ the villain, not the user.
 | `brand/favicon.ico` | 16 / 32 / 48 | Legacy browsers |
 | `brand/favicon-16/32/48.png`, `apple-touch-icon.png` | Raster icons (180 on ink) | Platforms that need PNG |
 | `readme/hero-dark.png` · `hero-light.png` | 1600×880 (800 px @2x) | README hero via `<picture>` |
+| `readme/hero-narrow-dark.png` · `hero-narrow-light.png` | 720×1040 (360 px @2x) | Narrow README hero via `<picture>` |
+| `art/letter-{returned,delivered}-{pale,offwhite,ultra}.png` | 704×400 (352 px @2x) | 1-bit envelope plates in the hero and social card |
+| `art/letter-*-narrow.png` | 612×348 (306 px @2x) | Narrow copies for the phone hero |
 | `demo/demo.gif` | Flow A, 960×600, 13.5 s, loops | README, site, social posts |
 | `demo/storyboard.png` | The 7 beats of flow A | Review, recording a real capture |
 | `social/npm-banner.png` | 1200×400 | npm / package listings |
@@ -131,13 +134,16 @@ The identity is these elements and nothing else decorates:
 - **Wavy cancellation bars.** Five wavy strokes; they cancel the returned
   envelope's stamp.
 - **Airmail chevrons.** A zigzag rule between bands and on envelope edges.
-- **Envelopes.** The hero metaphor: returned (address `C:\root\projects` with
-  `C:\` struck, cancellation bars, a rectangular "Returned to sender" mark, the
-  verbatim error line `Location not found: C:\root\projects`) and delivered
-  (address `/root/projects`, a round "Delivered" postmark over the `/cd` stamp,
-  detail line `/root/projects:main`).
-- No rounded corners, no shadows, no emoji, no icon libraries, no photos.
-  All text is horizontal.
+- **Envelopes.** The hero metaphor: two physical envelopes, dithered in 1-bit
+  with light from the upper left and a shallow three-quarter view. The returned
+  letter is creased, has a folded corner and drifting fibres; it carries the
+  struck `C:\root\projects`, wavy cancellation bars and a boxed return mark.
+  The delivered letter is clean and postmarked over the `/cd` stamp at
+  `/root/projects`. The micro labels and address captions carry the exact
+  meanings; the artwork is decorative.
+- No rounded corners, UI shadows, emoji, icon libraries or photos in the
+  interface. All text is horizontal. Contact and cast shadows belong to the
+  1-bit illustrations only (D4/D7).
 
 ## Signature
 
@@ -148,6 +154,18 @@ to the author's site but never prints the domain as visible text. It is never
 on the plugin mark and never on the bug's cancellation bars. The path is copied
 verbatim into `_build/postal.js` (`SIGNATURE_PATH`, viewBox `0 10 1000 275`,
 fill and stroke `currentColor`, stroke width 9.5, round joins).
+
+## Letter illustrations
+
+`art/letter-{returned,delivered}-{pale,offwhite,ultra}.png` are the hero and social-card
+illustrations, generated from `_build/envelopes.js` by `_build/art.ts`. Each is a single ink on
+transparency: `pale` (`#C5C2EB`) for ink grounds, `offwhite` (`#EEEAE4`) for ultra grounds and
+`ultra` (`#12078F`) for paper/offwhite grounds. The `-narrow` set is sampled at 306×174 CSS px for
+the phone hero. They follow the family art-direction rules: one action per frame, orthographic
+three-quarter projection, upper-left key light, ambient occlusion, paper grain, contact and cast
+shadows, a folded corner and drifting fibres, then 4×4 ordered dither and nearest 2× upscale.
+`bun assets/_build/art.ts --check` verifies the committed PNGs against a fresh deterministic render.
+They are MIT like the rest of the repository.
 
 ## Art plate
 
@@ -161,8 +179,8 @@ like the rest of the repository (MIT). They are not rebuilt by `_build/`.
 
 ## Rebuilding
 
-Everything except the art plate is generated from `_build/` with Bun and the
-system Chromium, driven over the DevTools protocol. No npm packages.
+Everything except the sorting-rack art plate is generated from `_build/` with
+Bun and the system Chromium, driven over the DevTools protocol. No npm packages.
 
 ```bash
 bash assets/_build/build.sh
@@ -172,6 +190,9 @@ CHROME_BIN=/usr/bin/google-chrome-stable bash assets/_build/build.sh
 
 - `logo.ts`: mark geometry (single source of truth); writes every SVG in
   `brand/` plus the 16/48/180 raster grids.
+- `envelopes.js` + `art.ts`: the deterministic projected-envelope scene and
+  its 1-bit ordered-dither PNG writer. `bun art.ts` rebuilds both the wide and
+  narrow letter plates; no ImageMagick needed.
 - `postal.js`: palette, cancellation bars, chevrons, signature and envelopes,
   shared by the layouts and `logo.ts`.
 - `theme.css`: tokens (dark default, `[data-theme=light]` paper) and the

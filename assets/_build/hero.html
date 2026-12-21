@@ -4,24 +4,63 @@
 <link rel="stylesheet" href="theme.css">
 <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'dark'</script>
 <style>
-  body { width: 800px; height: 440px; padding: 26px 32px 0; overflow: hidden; }
+  body { width: 800px; height: 440px; padding: 20px 32px 0; overflow: hidden; }
   .pair { display: grid; grid-template-columns: 352px 352px; gap: 32px; }
-  .label { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--voice); }
+  .label { display: flex; align-items: center; gap: 10px; height: 13px; margin-bottom: 8px; color: var(--voice); white-space: nowrap; }
   .label i { flex: 1; height: 1px; background: var(--rule); }
-  [data-theme='light'] .env { outline: 1px solid var(--rule-envelope); }
-  .air { margin: 22px -32px 0; }
-  .pitch { display: grid; grid-template-columns: 96px 1fr; gap: 24px; align-items: center; margin-top: 24px; }
+  .art { position: relative; display: block; width: 352px; height: 200px; }
+  .art img { position: absolute; left: 0; top: 0; display: block; width: 352px; height: 200px; image-rendering: pixelated; }
+  [data-theme='dark'] .light, [data-theme='light'] .dark { display: none; }
+  .cap { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; height: 16px; font: 600 13px / 1.2 var(--body); color: var(--quiet); white-space: nowrap; }
+  .cap b { color: var(--text); font-weight: 600; }
+  .cap .result { margin-left: auto; color: var(--voice); text-transform: uppercase; letter-spacing: 0.13em; }
+  .air { height: 14px; margin: 14px -32px 0; color: var(--voice); }
+  .pitch { display: grid; grid-template-columns: 96px 1fr; gap: 24px; align-items: center; margin-top: 13px; }
   .pitch .logo { width: 96px; height: 96px; }
   h1 { font-size: 36px; white-space: nowrap; }
-  .feats { display: flex; margin-top: 14px; font-size: 16px; font-weight: 600; line-height: 1; }
-  .feats li { list-style: none; padding: 0 16px; border-left: 1px solid var(--rule); }
+  .feats { display: flex; margin-top: 11px; font-size: 16px; font-weight: 600; line-height: 1.1; }
+  .feats li { list-style: none; padding: 0 14px; border-left: 1px solid var(--rule); }
   .feats li:first-child { padding-left: 0; border-left: 0; }
-  .note { margin-top: 12px; color: var(--quiet); font-size: 13px; line-height: 1; }
+  .note { margin-top: 9px; color: var(--quiet); font-size: 13px; line-height: 1.3; }
+  .lead { display: none; }
+
+  @media (max-width: 600px) {
+    body { width: 360px; height: 520px; padding: 18px 27px 0; }
+    .lead { display: block; margin-bottom: 13px; font-size: 27px; line-height: 1.05; text-align: center; white-space: nowrap; }
+    .pair { grid-template-columns: 306px; gap: 11px; }
+    .label { height: 13px; margin-bottom: 4px; font-size: 13px; letter-spacing: 0.12em; }
+    .art, .art img { width: 306px; height: 174px; }
+    .cap { margin-top: 3px; height: 16px; }
+    .air, .pitch { display: none; }
+  }
 </style>
 <body>
+  <p class="lead display">/cd without the <span class="strike">C:\</span></p>
   <div class="pair">
-    <div><p class="label mic">Before — built-in /cd<i></i></p><div data-postal="envelope" data-arg="returned"></div></div>
-    <div><p class="label mic">After — opencode-remote-cd<i></i></p><div data-postal="envelope" data-arg="delivered"></div></div>
+    <div class="col">
+      <p class="label mic">Before — built-in /cd<i></i></p>
+      <picture class="art light">
+        <source media="(max-width: 600px)" srcset="../art/letter-returned-ultra-narrow.png">
+        <img src="../art/letter-returned-ultra.png" width="352" height="200" alt="">
+      </picture>
+      <picture class="art dark">
+        <source media="(max-width: 600px)" srcset="../art/letter-returned-pale-narrow.png">
+        <img src="../art/letter-returned-pale.png" width="352" height="200" alt="">
+      </picture>
+      <p class="cap"><span>To</span><b><span class="strike">C:\</span>root\projects</b><span class="result">Returned</span></p>
+    </div>
+    <div class="col">
+      <p class="label mic">After — opencode-remote-cd<i></i></p>
+      <picture class="art light">
+        <source media="(max-width: 600px)" srcset="../art/letter-delivered-ultra-narrow.png">
+        <img src="../art/letter-delivered-ultra.png" width="352" height="200" alt="">
+      </picture>
+      <picture class="art dark">
+        <source media="(max-width: 600px)" srcset="../art/letter-delivered-pale-narrow.png">
+        <img src="../art/letter-delivered-pale.png" width="352" height="200" alt="">
+      </picture>
+      <p class="cap"><span>To</span><b>/root/projects</b><span class="result">Delivered</span></p>
+    </div>
   </div>
   <div class="air" data-postal="chevrons" data-arg="-4.5"></div>
   <div class="pitch">
@@ -38,3 +77,4 @@
   window.ready = true;
 </script>
 </body>
+</html>

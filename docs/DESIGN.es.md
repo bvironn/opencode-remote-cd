@@ -141,12 +141,18 @@ Es la única decoración. Cada elemento entrega información o la enmarca.
   para fondos ink, off para ultra, ultra para papel. Se muestra a 480×360 px CSS
   (intrínseco / 2), `image-rendering: pixelated`, nunca más chica,
   `alt=""` y `aria-hidden="true"`. Una vez por superficie.
-- **Nunca:** esquinas redondeadas, sombras, otros gradientes, vidrio, emoji,
-  librerías de íconos, fotos, badges con números que no existen.
+- **Nunca en la interfaz:** esquinas redondeadas, sombras, otros gradientes,
+  vidrio, emoji, librerías de íconos, fotos, badges con números que no existen.
+- **Nunca en ilustración:** sobres geométricos planos, más de una tinta o una
+  marca que finja ser un objeto.
 
 ## Metáfora del hero: la carta mal dirigida
 
-Dos sobres planos, gramática postal, sin trama.
+Dos sobres de papel físicos, tramados a 1 bit en vista de tres cuartos con luz
+superior izquierda. La carta devuelta está arrugada, con una esquina doblada y
+fibras que se desprenden; la entregada está nítida, estampillada y matasellada.
+Las microetiquetas y los pies con la dirección bajo cada sobre indican las rutas
+y el resultado exactos.
 
 | | Devuelta | Entregada |
 | --- | --- | --- |
@@ -216,10 +222,10 @@ trazo `currentColor`, stroke-width 9.5, uniones redondeadas).
 
 | Superficie | Tamaño | Notas |
 | --- | --- | --- |
-| Hero del README | 1600×880 (800 px CSS @2x), oscuro y claro | los dos sobres |
+| Hero del README | 1600×880 (800 px CSS @2x) y 720×1040 angosto, oscuro y claro | dos sobres físicos a 1 bit, etiquetas y pies con rutas |
 | GIF del demo | 960×600 | flujo A del selector; storyboard en `assets/demo/` |
 | Banner de npm | 1200×400 | marca, tagline, espacio del emisor |
-| Social preview | 1280×640 | marca, tagline, sobres, espacio del emisor |
+| Social preview | 1280×640 | marca, tagline, dos láminas de sobres a 1 bit, espacio del emisor |
 | Sitio | `site/index.html` | una página, GitHub Pages desde la raíz del repo |
 
 ## Referencias
